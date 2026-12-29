@@ -1,0 +1,624 @@
+{
+  "synthetic": true,
+  "courses": [
+    {
+      "id": "C01",
+      "title": "Responsive Layout Basics — Foundations",
+      "category": "ui",
+      "level": "beginner",
+      "durationMinutes": 35,
+      "description": "Original fictional learning module: Responsive Layout Basics.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C02",
+      "title": "Responsive Layout Basics — Practice",
+      "category": "ui",
+      "level": "intermediate",
+      "durationMinutes": 40,
+      "description": "Original fictional learning module: Responsive Layout Basics.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C03",
+      "title": "Keyboard Navigation — Foundations",
+      "category": "ui",
+      "level": "beginner",
+      "durationMinutes": 45,
+      "description": "Original fictional learning module: Keyboard Navigation.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C04",
+      "title": "Keyboard Navigation — Practice",
+      "category": "ui",
+      "level": "intermediate",
+      "durationMinutes": 50,
+      "description": "Original fictional learning module: Keyboard Navigation.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C05",
+      "title": "Design Tokens — Foundations",
+      "category": "ui",
+      "level": "beginner",
+      "durationMinutes": 55,
+      "description": "Original fictional learning module: Design Tokens.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C06",
+      "title": "Design Tokens — Practice",
+      "category": "ui",
+      "level": "intermediate",
+      "durationMinutes": 60,
+      "description": "Original fictional learning module: Design Tokens.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C07",
+      "title": "Responsive Images — Foundations",
+      "category": "ui",
+      "level": "beginner",
+      "durationMinutes": 65,
+      "description": "Original fictional learning module: Responsive Images.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C08",
+      "title": "Responsive Images — Practice",
+      "category": "ui",
+      "level": "intermediate",
+      "durationMinutes": 70,
+      "description": "Original fictional learning module: Responsive Images.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C09",
+      "title": "Accessible Forms — Foundations",
+      "category": "ui",
+      "level": "beginner",
+      "durationMinutes": 75,
+      "description": "Original fictional learning module: Accessible Forms.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C10",
+      "title": "Accessible Forms — Practice",
+      "category": "ui",
+      "level": "intermediate",
+      "durationMinutes": 80,
+      "description": "Original fictional learning module: Accessible Forms.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C11",
+      "title": "Dialog Interaction — Foundations",
+      "category": "ui",
+      "level": "beginner",
+      "durationMinutes": 85,
+      "description": "Original fictional learning module: Dialog Interaction.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C12",
+      "title": "Dialog Interaction — Practice",
+      "category": "ui",
+      "level": "intermediate",
+      "durationMinutes": 90,
+      "description": "Original fictional learning module: Dialog Interaction.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C13",
+      "title": "Grid Layout — Foundations",
+      "category": "ui",
+      "level": "beginner",
+      "durationMinutes": 30,
+      "description": "Original fictional learning module: Grid Layout.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C14",
+      "title": "Grid Layout — Practice",
+      "category": "ui",
+      "level": "intermediate",
+      "durationMinutes": 35,
+      "description": "Original fictional learning module: Grid Layout.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C15",
+      "title": "Theme Switching — Foundations",
+      "category": "ui",
+      "level": "beginner",
+      "durationMinutes": 40,
+      "description": "Original fictional learning module: Theme Switching.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C16",
+      "title": "Theme Switching — Practice",
+      "category": "ui",
+      "level": "intermediate",
+      "durationMinutes": 45,
+      "description": "Original fictional learning module: Theme Switching.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C17",
+      "title": "Async Data and Race Conditions — Foundations",
+      "category": "web",
+      "level": "beginner",
+      "durationMinutes": 50,
+      "description": "Original fictional learning module: Async Data and Race Conditions.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C18",
+      "title": "Async Data and Race Conditions — Practice",
+      "category": "web",
+      "level": "intermediate",
+      "durationMinutes": 55,
+      "description": "Original fictional learning module: Async Data and Race Conditions.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C19",
+      "title": "Forms and Validation — Foundations",
+      "category": "web",
+      "level": "beginner",
+      "durationMinutes": 60,
+      "description": "Original fictional learning module: Forms and Validation.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C20",
+      "title": "Forms and Validation — Practice",
+      "category": "web",
+      "level": "intermediate",
+      "durationMinutes": 65,
+      "description": "Original fictional learning module: Forms and Validation.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C21",
+      "title": "URL State — Foundations",
+      "category": "web",
+      "level": "beginner",
+      "durationMinutes": 70,
+      "description": "Original fictional learning module: URL State.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C22",
+      "title": "URL State — Practice",
+      "category": "web",
+      "level": "intermediate",
+      "durationMinutes": 75,
+      "description": "Original fictional learning module: URL State.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C23",
+      "title": "REST Integration — Foundations",
+      "category": "web",
+      "level": "beginner",
+      "durationMinutes": 80,
+      "description": "Original fictional learning module: REST Integration.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C24",
+      "title": "REST Integration — Practice",
+      "category": "web",
+      "level": "intermediate",
+      "durationMinutes": 85,
+      "description": "Original fictional learning module: REST Integration.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C25",
+      "title": "Component State — Foundations",
+      "category": "web",
+      "level": "beginner",
+      "durationMinutes": 90,
+      "description": "Original fictional learning module: Component State.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C26",
+      "title": "Component State — Practice",
+      "category": "web",
+      "level": "intermediate",
+      "durationMinutes": 30,
+      "description": "Original fictional learning module: Component State.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C27",
+      "title": "Optimistic Updates — Foundations",
+      "category": "web",
+      "level": "beginner",
+      "durationMinutes": 35,
+      "description": "Original fictional learning module: Optimistic Updates.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C28",
+      "title": "Optimistic Updates — Practice",
+      "category": "web",
+      "level": "intermediate",
+      "durationMinutes": 40,
+      "description": "Original fictional learning module: Optimistic Updates.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C29",
+      "title": "Error Recovery — Foundations",
+      "category": "web",
+      "level": "beginner",
+      "durationMinutes": 45,
+      "description": "Original fictional learning module: Error Recovery.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C30",
+      "title": "Error Recovery — Practice",
+      "category": "web",
+      "level": "intermediate",
+      "durationMinutes": 50,
+      "description": "Original fictional learning module: Error Recovery.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C31",
+      "title": "Pagination — Foundations",
+      "category": "web",
+      "level": "beginner",
+      "durationMinutes": 55,
+      "description": "Original fictional learning module: Pagination.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C32",
+      "title": "Pagination — Practice",
+      "category": "web",
+      "level": "intermediate",
+      "durationMinutes": 60,
+      "description": "Original fictional learning module: Pagination.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C33",
+      "title": "Component Test Patterns — Foundations",
+      "category": "testing",
+      "level": "beginner",
+      "durationMinutes": 65,
+      "description": "Original fictional learning module: Component Test Patterns.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C34",
+      "title": "Component Test Patterns — Practice",
+      "category": "testing",
+      "level": "intermediate",
+      "durationMinutes": 70,
+      "description": "Original fictional learning module: Component Test Patterns.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C35",
+      "title": "API Contract Testing — Foundations",
+      "category": "testing",
+      "level": "beginner",
+      "durationMinutes": 75,
+      "description": "Original fictional learning module: API Contract Testing.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C36",
+      "title": "API Contract Testing — Practice",
+      "category": "testing",
+      "level": "intermediate",
+      "durationMinutes": 80,
+      "description": "Original fictional learning module: API Contract Testing.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C37",
+      "title": "Unit Tests — Foundations",
+      "category": "testing",
+      "level": "beginner",
+      "durationMinutes": 85,
+      "description": "Original fictional learning module: Unit Tests.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C38",
+      "title": "Unit Tests — Practice",
+      "category": "testing",
+      "level": "intermediate",
+      "durationMinutes": 90,
+      "description": "Original fictional learning module: Unit Tests.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C39",
+      "title": "Mock Servers — Foundations",
+      "category": "testing",
+      "level": "beginner",
+      "durationMinutes": 30,
+      "description": "Original fictional learning module: Mock Servers.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C40",
+      "title": "Mock Servers — Practice",
+      "category": "testing",
+      "level": "intermediate",
+      "durationMinutes": 35,
+      "description": "Original fictional learning module: Mock Servers.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C41",
+      "title": "Test Isolation — Foundations",
+      "category": "testing",
+      "level": "beginner",
+      "durationMinutes": 40,
+      "description": "Original fictional learning module: Test Isolation.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C42",
+      "title": "Test Isolation — Practice",
+      "category": "testing",
+      "level": "intermediate",
+      "durationMinutes": 45,
+      "description": "Original fictional learning module: Test Isolation.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C43",
+      "title": "Regression Tests — Foundations",
+      "category": "testing",
+      "level": "beginner",
+      "durationMinutes": 50,
+      "description": "Original fictional learning module: Regression Tests.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C44",
+      "title": "Regression Tests — Practice",
+      "category": "testing",
+      "level": "intermediate",
+      "durationMinutes": 55,
+      "description": "Original fictional learning module: Regression Tests.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C45",
+      "title": "Boundary Cases — Foundations",
+      "category": "testing",
+      "level": "beginner",
+      "durationMinutes": 60,
+      "description": "Original fictional learning module: Boundary Cases.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C46",
+      "title": "Boundary Cases — Practice",
+      "category": "testing",
+      "level": "intermediate",
+      "durationMinutes": 65,
+      "description": "Original fictional learning module: Boundary Cases.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C47",
+      "title": "End-to-end Journeys — Foundations",
+      "category": "testing",
+      "level": "beginner",
+      "durationMinutes": 70,
+      "description": "Original fictional learning module: End-to-end Journeys.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "C48",
+      "title": "End-to-end Journeys — Practice",
+      "category": "testing",
+      "level": "intermediate",
+      "durationMinutes": 75,
+      "description": "Original fictional learning module: End-to-end Journeys.",
+      "updatedAt": "2026-12-29T12:00:00Z"
+    }
+  ],
+  "favorites": [
+    {
+      "courseId": "C01",
+      "saved": true
+    },
+    {
+      "courseId": "C05",
+      "saved": true
+    },
+    {
+      "courseId": "C09",
+      "saved": true
+    },
+    {
+      "courseId": "C13",
+      "saved": true
+    },
+    {
+      "courseId": "C17",
+      "saved": true
+    },
+    {
+      "courseId": "C21",
+      "saved": true
+    },
+    {
+      "courseId": "C25",
+      "saved": true
+    },
+    {
+      "courseId": "C29",
+      "saved": true
+    },
+    {
+      "courseId": "C33",
+      "saved": true
+    },
+    {
+      "courseId": "C37",
+      "saved": true
+    },
+    {
+      "courseId": "C41",
+      "saved": true
+    },
+    {
+      "courseId": "C45",
+      "saved": true
+    }
+  ],
+  "plan": {
+    "version": 1,
+    "items": [
+      {
+        "id": "P01",
+        "courseId": "C01",
+        "status": "planned",
+        "note": "Demo learning note",
+        "version": 1
+      },
+      {
+        "id": "P02",
+        "courseId": "C07",
+        "status": "in_progress",
+        "note": "Demo learning note",
+        "version": 1
+      },
+      {
+        "id": "P03",
+        "courseId": "C13",
+        "status": "done",
+        "note": "Demo learning note",
+        "version": 1
+      },
+      {
+        "id": "P04",
+        "courseId": "C19",
+        "status": "planned",
+        "note": "Demo learning note",
+        "version": 1
+      },
+      {
+        "id": "P05",
+        "courseId": "C25",
+        "status": "in_progress",
+        "note": "Demo learning note",
+        "version": 1
+      },
+      {
+        "id": "P06",
+        "courseId": "C31",
+        "status": "done",
+        "note": "Demo learning note",
+        "version": 1
+      },
+      {
+        "id": "P07",
+        "courseId": "C37",
+        "status": "planned",
+        "note": "Demo learning note",
+        "version": 1
+      },
+      {
+        "id": "P08",
+        "courseId": "C43",
+        "status": "in_progress",
+        "note": "Demo learning note",
+        "version": 1
+      }
+    ]
+  },
+  "mockScenarios": [
+    {
+      "id": "M01",
+      "name": "Normal",
+      "status": 200,
+      "delayMs": 300
+    },
+    {
+      "id": "M02",
+      "name": "Slow",
+      "status": 200,
+      "delayMs": 2500
+    },
+    {
+      "id": "M03",
+      "name": "Empty",
+      "status": 200,
+      "items": []
+    },
+    {
+      "id": "M04",
+      "name": "Network failure",
+      "error": "network"
+    },
+    {
+      "id": "M05",
+      "name": "Transient 503",
+      "sequence": [
+        503,
+        200
+      ]
+    },
+    {
+      "id": "M06",
+      "name": "Rate limit",
+      "status": 429,
+      "retryAfterSeconds": 5
+    },
+    {
+      "id": "M07",
+      "name": "Auth failure",
+      "status": 401,
+      "alternateStatus": 403
+    },
+    {
+      "id": "M08",
+      "name": "Missing detail",
+      "status": 404
+    },
+    {
+      "id": "M09",
+      "name": "Version conflict",
+      "status": 409,
+      "currentVersion": 2
+    },
+    {
+      "id": "M10",
+      "name": "Out-of-order",
+      "requestA_ms": 1800,
+      "requestB_ms": 200
+    },
+    {
+      "id": "M11",
+      "name": "Favorite failure",
+      "status": 503,
+      "rollbackExpected": true
+    },
+    {
+      "id": "M12",
+      "name": "Offline/reconnect",
+      "sequence": [
+        "offline",
+        "online"
+      ]
+    }
+  ]
+}
