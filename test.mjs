@@ -33,3 +33,54 @@ test('StateCraft plan version checks and replay',()=>withServer(createStateCraft
  r=await req(path,{method:'PATCH',headers:{...auth,'Idempotency-Key':'stale'},body});assert.equal(r.status,409);assert.equal(r.data.current.version,2);
  r=await req(path,{method:'PATCH',headers:{...auth,'Idempotency-Key':'conflict','X-Mock-Scenario':'M09'},body:{...body,expectedVersion:2}});assert.equal(r.status,409);assert.equal(r.data.version,3)
 }));
+
+test('StateCraft slow read, expired session and offline/reconnect scenarios',()=>withServer(createStateCraft,async req=>{
+ const slow=await req('/courses?limit=2',{headers:{'X-Mock-Scenario':'M02'}});
+ assert.equal(slow.status,200);
+ assert.equal(slow.data.items.length,2);
+ const expired=await req('/courses',{headers:{'X-Mock-Scenario':'M07'}});
+ assert.equal(expired.status,401);
+ assert.equal(expired.data.code,'AUTH_REQUIRED');
+ await assert.rejects(req('/courses',{headers:{'X-Mock-Scenario':'M12'}}));
+ await assert.rejects(req('/me/favorites/C02',{method:'PUT',headers:{...auth,'Idempotency-Key':'offline','X-Mock-Scenario':'M12'},body:{desiredSaved:true}}));
+ const recovered=await req('/courses');
+ assert.equal(recovered.status,200);
+ const favorites=await req('/me/favorites',{headers:auth});
+ assert.equal(favorites.data.items.some(x=>x.courseId==='C02'),false);
+}));
+
+test('StateCraft reset restores seed, replay cache and transient read behavior',()=>withServer(createStateCraft,async req=>{
+ const favorite='/me/favorites/C02',headers={...auth,'Idempotency-Key':'reset-favorite'};
+ const initial=await req('/me/plan',{headers:auth});
+ assert.equal(initial.data.items.length,8);
+ assert.equal((await req('/__test/scenarios')).data.length,12);
+ assert.equal((await req(favorite,{method:'PUT',headers,body:{desiredSaved:true}})).status,200);
+ assert.equal((await req('/me/plan/P01',{method:'PATCH',headers:{...auth,'Idempotency-Key':'reset-plan'},body:{status:'done',note:'Changed',expectedVersion:1}})).status,200);
+ assert.equal((await req('/courses',{headers:{'X-Mock-Scenario':'M05'}})).status,503);
+ assert.equal((await req('/courses',{headers:{'X-Mock-Scenario':'M05'}})).status,200);
+ assert.deepEqual((await req('/__test/reset',{method:'POST'})).data,{reset:true});
+ assert.deepEqual((await req('/me/plan',{headers:auth})).data,initial.data);
+ const favorites=await req('/me/favorites',{headers:auth});
+ assert.equal(favorites.data.items.length,12);
+ assert.equal(favorites.data.items.some(x=>x.courseId==='C02'),false);
+ assert.equal((await req(favorite,{method:'PUT',headers,body:{desiredSaved:false}})).status,200);
+ assert.equal((await req('/courses',{headers:{'X-Mock-Scenario':'M05'}})).status,503);
+}));
+
+test('StateCraft validation and local browser CORS contract',()=>withServer(createStateCraft,async req=>{
+ assert.equal((await req('/courses?category=invalid')).data.code,'INVALID_CATEGORY');
+ assert.equal((await req('/courses?level=expert')).data.code,'INVALID_LEVEL');
+ assert.equal((await req('/courses',{headers:{'X-Mock-Scenario':'invalid'}})).data.code,'UNKNOWN_SCENARIO');
+ assert.equal((await req('/courses/C99')).status,404);
+ assert.equal((await req('/me/favorites/C02',{method:'PUT',headers:auth,body:{desiredSaved:true}})).data.code,'INVALID_KEY');
+ assert.equal((await req('/me/plan/P01',{method:'PATCH',headers:{...auth,'Idempotency-Key':'bad-note'},body:{status:'done',note:'x'.repeat(501),expectedVersion:1}})).data.code,'VALIDATION');
+ const preflight=await req('/me/favorites/C02',{method:'OPTIONS',headers:{Origin:'http://localhost:5173','Access-Control-Request-Method':'PUT','Access-Control-Request-Headers':'authorization,idempotency-key,content-type'}});
+ assert.equal(preflight.status,204);
+ assert.equal(preflight.headers.get('Access-Control-Allow-Origin'),'http://localhost:5173');
+ assert.match(preflight.headers.get('Access-Control-Allow-Headers'),/Idempotency-Key/i);
+ const limited=await req('/courses',{headers:{Origin:'http://127.0.0.1:5173','X-Mock-Scenario':'M06'}});
+ assert.equal(limited.headers.get('Access-Control-Expose-Headers'),'Retry-After');
+ assert.equal(limited.headers.get('Retry-After'),'5');
+ const external=await req('/courses',{headers:{Origin:'https://example.com'}});
+ assert.equal(external.headers.get('Access-Control-Allow-Origin'),null);
+}));
