@@ -52,7 +52,7 @@ F01 URL navigation restores filter and page. F02 Debounced search (default 300 m
 
 ### 4. API and data
 
-GET /courses?q&category&level&page&limit → {items,total,page,limit}; GET /courses/:id; GET /me/favorites; PUT /me/favorites/:id {desiredSaved} + Idempotency-Key; GET /me/plan; PATCH /me/plan/:id {status,note,expectedVersion} + Idempotency-Key. Error {code,message}; conflict also current and version. Course fields id,title,category,level,durationMinutes,description,updatedAt. Verified JSON seed contains 48 courses, 12 favorites, 8 plan items and 12 scenario definitions. Exact IDs and values: [seed.json](statecraft/seed.json). OpenAPI 3.1 and runnable local Node.js mock are ready: [OpenAPI](statecraft/openapi.json). Package: [README](README.md). Four HTTP integration test groups pass. Real auth, database persistence, reference UI and UI acceptance tests remain pending.
+GET /courses?q&category&level&page&limit → {items,total,page,limit}; GET /courses/:id; GET /me/favorites; PUT /me/favorites/:id {desiredSaved} + Idempotency-Key; GET /me/plan; PATCH /me/plan/:id {status,note,expectedVersion} + Idempotency-Key. Error {code,message}; conflict also current and version. Course fields id,title,category,level,durationMinutes,description,updatedAt. Verified JSON seed contains 48 courses, 12 favorites, 8 plan items and 12 scenario definitions. Exact IDs and values: [seed.json](statecraft/seed.json). OpenAPI 3.1 and runnable local Node.js mock are ready: [OpenAPI](statecraft/openapi.json). Package: [README](README.md). Seven HTTP integration test groups cover all twelve mock scenarios, pagination, validation, replay, reset and CORS headers. Real auth, database persistence, reference UI and UI acceptance tests remain pending.
 
 ### 5. Reproducible testing
 
